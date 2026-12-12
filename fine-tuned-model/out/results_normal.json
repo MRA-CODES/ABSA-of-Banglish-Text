@@ -1,0 +1,10 @@
+{
+  "rows": 1066,
+  "aspect_F1": 0.036,
+  "aspect+sentiment_F1": 0.024,
+  "sentiment_acc": 0.679,
+  "exact_match": 0.092,
+  "sarcasm_acc": 0.261,
+  "sarcasm_F1": 0.221,
+  "format_errors": 1.0
+}

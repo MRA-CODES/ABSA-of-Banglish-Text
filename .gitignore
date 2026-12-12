@@ -1,0 +1,15 @@
+
+/absa_work/Datasets/original-datasets/Not Using
+annotated_full.csv
+stage1.parquet
+stage1_check.csv
+stage1_filter.py
+
+/fine-tuned-model/venv
+
+
+__pycache__/
+*.py[cod]
+
+
+*.bin
